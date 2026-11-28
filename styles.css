@@ -141,7 +141,7 @@ width: 0;
 height: 2px;
 background-color: currentColor;
 transform: translateX(-50%);
-transition: width 300 ease;
+transition: width 300ms ease;
 }
 
 .nav__link:not(.nav__link--primary):hover::after {
@@ -201,7 +201,7 @@ width: 0;
 height: 2px;
 background-color: currentColor;
 transform: translateX(-50%);
-transition: width 300 ease;
+transition: width 300ms ease;
 }
 
 .menu__link:hover {
@@ -363,7 +363,7 @@ cursor: not-allowed;
 }
 
 .book:hover .book__img {
-transform: scale (1.03);
+transform: scale(1.03);
 }
 
 .no-cursor {
@@ -458,7 +458,7 @@ width: 0;
 height: 2px;
 background-color: currentColor;
 transform: translateX(-50%);
-transition: width 300 ease;
+transition: width 300ms ease;
 }
 
 .footer__link:hover {
